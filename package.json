@@ -1,0 +1,32 @@
+{
+  "name": "exact-docs-ja",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "sync": "node scripts/sync.ts",
+    "sync:dry-run": "node scripts/sync.ts --provider dry-run",
+    "sync:prepare": "node scripts/sync.ts --provider export",
+    "sync:apply": "node scripts/sync.ts --provider import",
+    "sync:gemini": "node scripts/sync.ts --provider gemini --model gemini-2.5-flash",
+    "sync:gemini-lite": "node scripts/sync.ts --provider gemini --model gemini-2.5-flash-lite",
+    "sync:openai": "node scripts/sync.ts --provider openai --model gpt-5-mini",
+    "sync:cost": "node scripts/sync.ts --cost-report",
+    "test": "node --test scripts/test/*.test.ts",
+    "typecheck": "astro sync && tsc --noEmit"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}

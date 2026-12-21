@@ -1,0 +1,558 @@
+{
+  "syncedAt": "2026-12-20T12:42:48.517Z",
+  "totalPages": 92,
+  "pages": {
+    "docs": {
+      "officialUrl": "https://exact.expo.dev/docs",
+      "translatedBlocks": 15,
+      "totalBlocks": 15,
+      "modificationDate": "2026-12-16"
+    },
+    "docs/start": {
+      "officialUrl": "https://exact.expo.dev/docs/start",
+      "translatedBlocks": 43,
+      "totalBlocks": 43,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/start-site": {
+      "officialUrl": "https://exact.expo.dev/docs/start-site",
+      "translatedBlocks": 38,
+      "totalBlocks": 38,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/migrate": {
+      "officialUrl": "https://exact.expo.dev/docs/migrate",
+      "translatedBlocks": 38,
+      "totalBlocks": 38,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/learn/contract-for-humans": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans",
+      "translatedBlocks": 4,
+      "totalBlocks": 4,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/your-first-component": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/your-first-component",
+      "translatedBlocks": 13,
+      "totalBlocks": 13,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/files-indentation-and-literals": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/files-indentation-and-literals",
+      "translatedBlocks": 16,
+      "totalBlocks": 16,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/values-and-types": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/values-and-types",
+      "translatedBlocks": 12,
+      "totalBlocks": 12,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/expressions-and-functions": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/expressions-and-functions",
+      "translatedBlocks": 12,
+      "totalBlocks": 12,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/state-derives-and-actions": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/state-derives-and-actions",
+      "translatedBlocks": 9,
+      "totalBlocks": 9,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/views-and-repeated-content": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/views-and-repeated-content",
+      "translatedBlocks": 14,
+      "totalBlocks": 14,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/components-providers-and-slots": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/components-providers-and-slots",
+      "translatedBlocks": 7,
+      "totalBlocks": 7,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/routes-and-overlays": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/routes-and-overlays",
+      "translatedBlocks": 9,
+      "totalBlocks": 9,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/resources-and-mutations": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/resources-and-mutations",
+      "translatedBlocks": 22,
+      "totalBlocks": 22,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/contract-for-humans/time-and-localization": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/contract-for-humans/time-and-localization",
+      "translatedBlocks": 11,
+      "totalBlocks": 11,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/typescript": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/typescript",
+      "translatedBlocks": 55,
+      "totalBlocks": 55,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/forma": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/forma",
+      "translatedBlocks": 39,
+      "totalBlocks": 39,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/learn/styles": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/styles",
+      "translatedBlocks": 43,
+      "totalBlocks": 43,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/motion": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/motion",
+      "translatedBlocks": 46,
+      "totalBlocks": 46,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/learn/studio": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/studio",
+      "translatedBlocks": 25,
+      "totalBlocks": 25,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/learn/data": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/data",
+      "translatedBlocks": 35,
+      "totalBlocks": 35,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/learn/data-on-the-web": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/data-on-the-web",
+      "translatedBlocks": 59,
+      "totalBlocks": 59,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/learn/sign-in": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/sign-in",
+      "translatedBlocks": 52,
+      "totalBlocks": 52,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/learn/interactions": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/interactions",
+      "translatedBlocks": 46,
+      "totalBlocks": 46,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/learn/browser-interactions": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/browser-interactions",
+      "translatedBlocks": 33,
+      "totalBlocks": 33,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/learn/ios-haptics": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/ios-haptics",
+      "translatedBlocks": 14,
+      "totalBlocks": 14,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/learn/testing": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/testing",
+      "translatedBlocks": 46,
+      "totalBlocks": 46,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/games": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/games",
+      "translatedBlocks": 136,
+      "totalBlocks": 136,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/games-3d": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/games-3d",
+      "translatedBlocks": 105,
+      "totalBlocks": 105,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/learn/aseprite": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/aseprite",
+      "translatedBlocks": 8,
+      "totalBlocks": 8,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/learn/two-finger-input": {
+      "officialUrl": "https://exact.expo.dev/docs/learn/two-finger-input",
+      "translatedBlocks": 10,
+      "totalBlocks": 10,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/platforms": {
+      "officialUrl": "https://exact.expo.dev/docs/platforms",
+      "translatedBlocks": 11,
+      "totalBlocks": 11,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/platforms/ios": {
+      "officialUrl": "https://exact.expo.dev/docs/platforms/ios",
+      "translatedBlocks": 25,
+      "totalBlocks": 25,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/platforms/android": {
+      "officialUrl": "https://exact.expo.dev/docs/platforms/android",
+      "translatedBlocks": 21,
+      "totalBlocks": 21,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/platforms/macos": {
+      "officialUrl": "https://exact.expo.dev/docs/platforms/macos",
+      "translatedBlocks": 21,
+      "totalBlocks": 21,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/platforms/linux": {
+      "officialUrl": "https://exact.expo.dev/docs/platforms/linux",
+      "translatedBlocks": 22,
+      "totalBlocks": 22,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/platforms/windows": {
+      "officialUrl": "https://exact.expo.dev/docs/platforms/windows",
+      "translatedBlocks": 11,
+      "totalBlocks": 11,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/platforms/terminal": {
+      "officialUrl": "https://exact.expo.dev/docs/platforms/terminal",
+      "translatedBlocks": 11,
+      "totalBlocks": 11,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/packages": {
+      "officialUrl": "https://exact.expo.dev/docs/packages",
+      "translatedBlocks": 76,
+      "totalBlocks": 76,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/builtins": {
+      "officialUrl": "https://exact.expo.dev/docs/builtins",
+      "translatedBlocks": 47,
+      "totalBlocks": 47,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/modules": {
+      "officialUrl": "https://exact.expo.dev/docs/modules",
+      "translatedBlocks": 90,
+      "totalBlocks": 90,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/examples/notes": {
+      "officialUrl": "https://exact.expo.dev/docs/examples/notes",
+      "translatedBlocks": 5,
+      "totalBlocks": 5,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/examples/stocktake": {
+      "officialUrl": "https://exact.expo.dev/docs/examples/stocktake",
+      "translatedBlocks": 11,
+      "totalBlocks": 11,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/examples/shop": {
+      "officialUrl": "https://exact.expo.dev/docs/examples/shop",
+      "translatedBlocks": 17,
+      "totalBlocks": 17,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/examples/sdui": {
+      "officialUrl": "https://exact.expo.dev/docs/examples/sdui",
+      "translatedBlocks": 17,
+      "totalBlocks": 17,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/examples/terminal-harness": {
+      "officialUrl": "https://exact.expo.dev/docs/examples/terminal-harness",
+      "translatedBlocks": 13,
+      "totalBlocks": 13,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/updates": {
+      "officialUrl": "https://exact.expo.dev/docs/updates",
+      "translatedBlocks": 20,
+      "totalBlocks": 20,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/store": {
+      "officialUrl": "https://exact.expo.dev/docs/store",
+      "translatedBlocks": 51,
+      "totalBlocks": 51,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/cli": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli",
+      "translatedBlocks": 14,
+      "totalBlocks": 14,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/help-and-feedback": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/help-and-feedback",
+      "translatedBlocks": 12,
+      "totalBlocks": 12,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/set-up-and-develop": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/set-up-and-develop",
+      "translatedBlocks": 10,
+      "totalBlocks": 10,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/check-format-and-fix": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/check-format-and-fix",
+      "translatedBlocks": 6,
+      "totalBlocks": 6,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/drive-a-session": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/drive-a-session",
+      "translatedBlocks": 18,
+      "totalBlocks": 18,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/inspect-and-edit": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/inspect-and-edit",
+      "translatedBlocks": 18,
+      "totalBlocks": 18,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/requests-records-and-checkpoints": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/requests-records-and-checkpoints",
+      "translatedBlocks": 16,
+      "totalBlocks": 16,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/studio-scenarios": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/studio-scenarios",
+      "translatedBlocks": 14,
+      "totalBlocks": 14,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/test-and-verify": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/test-and-verify",
+      "translatedBlocks": 4,
+      "totalBlocks": 4,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/cli/build-and-release": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/cli/build-and-release",
+      "translatedBlocks": 8,
+      "totalBlocks": 8,
+      "modificationDate": "2026-12-20"
+    },
+    "docs/reference/diagnostics": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/diagnostics",
+      "translatedBlocks": 3,
+      "totalBlocks": 3,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/diagnostics/command-line": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/diagnostics/command-line",
+      "translatedBlocks": 32,
+      "totalBlocks": 32,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/diagnostics/compiler": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/diagnostics/compiler",
+      "translatedBlocks": 12,
+      "totalBlocks": 12,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/diagnostics/checks-and-fixes": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/diagnostics/checks-and-fixes",
+      "translatedBlocks": 22,
+      "totalBlocks": 22,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/diagnostics/sessions": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/diagnostics/sessions",
+      "translatedBlocks": 28,
+      "totalBlocks": 28,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/diagnostics/studio-boards": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/diagnostics/studio-boards",
+      "translatedBlocks": 12,
+      "totalBlocks": 12,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/diagnostics/development-and-delivery": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/diagnostics/development-and-delivery",
+      "translatedBlocks": 22,
+      "totalBlocks": 22,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/compiler-diagnostics": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/compiler-diagnostics",
+      "translatedBlocks": 4,
+      "totalBlocks": 4,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/compiler-diagnostics/syntax": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/compiler-diagnostics/syntax",
+      "translatedBlocks": 32,
+      "totalBlocks": 32,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/compiler-diagnostics/types": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/compiler-diagnostics/types",
+      "translatedBlocks": 72,
+      "totalBlocks": 72,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/compiler-diagnostics/analysis": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/compiler-diagnostics/analysis",
+      "translatedBlocks": 8,
+      "totalBlocks": 8,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/compiler-diagnostics/routes": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/compiler-diagnostics/routes",
+      "translatedBlocks": 8,
+      "totalBlocks": 8,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/compiler-diagnostics/lowering": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/compiler-diagnostics/lowering",
+      "translatedBlocks": 43,
+      "totalBlocks": 43,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/compiler-diagnostics/imports-and-blocks": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/compiler-diagnostics/imports-and-blocks",
+      "translatedBlocks": 6,
+      "totalBlocks": 6,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/compiler-diagnostics/first-frame": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/compiler-diagnostics/first-frame",
+      "translatedBlocks": 5,
+      "totalBlocks": 5,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/contract-functions": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/contract-functions",
+      "translatedBlocks": 36,
+      "totalBlocks": 36,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/elements": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/elements",
+      "translatedBlocks": 8,
+      "totalBlocks": 8,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/controls": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/controls",
+      "translatedBlocks": 39,
+      "totalBlocks": 39,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/web": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/web",
+      "translatedBlocks": 99,
+      "totalBlocks": 99,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json",
+      "translatedBlocks": 4,
+      "totalBlocks": 4,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/identity-and-install": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/identity-and-install",
+      "translatedBlocks": 7,
+      "totalBlocks": 7,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/system-integration": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/system-integration",
+      "translatedBlocks": 13,
+      "totalBlocks": 13,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/packages-and-modules": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/packages-and-modules",
+      "translatedBlocks": 3,
+      "totalBlocks": 3,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/module-capabilities": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/module-capabilities",
+      "translatedBlocks": 8,
+      "totalBlocks": 8,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/grant-lines": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/grant-lines",
+      "translatedBlocks": 14,
+      "totalBlocks": 14,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/device-grants": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/device-grants",
+      "translatedBlocks": 7,
+      "totalBlocks": 7,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/data-build-and-run": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/data-build-and-run",
+      "translatedBlocks": 9,
+      "totalBlocks": 9,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/hosts-and-release": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/hosts-and-release",
+      "translatedBlocks": 7,
+      "totalBlocks": 7,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/app-json/static-web-build": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/app-json/static-web-build",
+      "translatedBlocks": 2,
+      "totalBlocks": 2,
+      "modificationDate": "2026-12-19"
+    },
+    "docs/reference/game-input": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/game-input",
+      "translatedBlocks": 7,
+      "totalBlocks": 7,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/reference/replay": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/replay",
+      "translatedBlocks": 32,
+      "totalBlocks": 32,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/reference/security": {
+      "officialUrl": "https://exact.expo.dev/docs/reference/security",
+      "translatedBlocks": 57,
+      "totalBlocks": 57,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/agents": {
+      "officialUrl": "https://exact.expo.dev/docs/agents",
+      "translatedBlocks": 31,
+      "totalBlocks": 31,
+      "modificationDate": "2026-12-18"
+    },
+    "docs/agents/contract-card": {
+      "officialUrl": "https://exact.expo.dev/docs/agents/contract-card",
+      "translatedBlocks": 1,
+      "totalBlocks": 1,
+      "modificationDate": "2026-12-18"
+    }
+  }
+}

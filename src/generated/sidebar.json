@@ -1,0 +1,450 @@
+[
+  {
+    "label": "ホーム",
+    "items": [
+      {
+        "label": "Exact ドキュメント",
+        "slug": "docs"
+      }
+    ]
+  },
+  {
+    "label": "はじめに",
+    "items": [
+      {
+        "label": "最初の Exact アプリを実行する",
+        "slug": "docs/start"
+      },
+      {
+        "label": "Web サイトを構築する",
+        "slug": "docs/start-site"
+      },
+      {
+        "label": "Exact 2 からの移行",
+        "slug": "docs/migrate"
+      }
+    ]
+  },
+  {
+    "label": "学ぶ",
+    "items": [
+      {
+        "label": "Contract：人間向けガイド",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "Contract：人間向けガイド（概要）",
+            "slug": "docs/learn/contract-for-humans"
+          },
+          {
+            "label": "最初のコンポーネント",
+            "slug": "docs/learn/contract-for-humans/your-first-component"
+          },
+          {
+            "label": "ファイル、インデント、リテラル",
+            "slug": "docs/learn/contract-for-humans/files-indentation-and-literals"
+          },
+          {
+            "label": "値と型",
+            "slug": "docs/learn/contract-for-humans/values-and-types"
+          },
+          {
+            "label": "式と関数",
+            "slug": "docs/learn/contract-for-humans/expressions-and-functions"
+          },
+          {
+            "label": "状態（state）、派生値（derive）、アクション",
+            "slug": "docs/learn/contract-for-humans/state-derives-and-actions"
+          },
+          {
+            "label": "ビューと繰り返しコンテンツ",
+            "slug": "docs/learn/contract-for-humans/views-and-repeated-content"
+          },
+          {
+            "label": "コンポーネント、プロバイダー、スロット",
+            "slug": "docs/learn/contract-for-humans/components-providers-and-slots"
+          },
+          {
+            "label": "ルートとオーバーレイ",
+            "slug": "docs/learn/contract-for-humans/routes-and-overlays"
+          },
+          {
+            "label": "リソースとミューテーション",
+            "slug": "docs/learn/contract-for-humans/resources-and-mutations"
+          },
+          {
+            "label": "時刻とローカライズ",
+            "slug": "docs/learn/contract-for-humans/time-and-localization"
+          }
+        ]
+      },
+      {
+        "label": "TypeScript でアプリロジックを書く",
+        "slug": "docs/learn/typescript"
+      },
+      {
+        "label": "Forma によるデザイントークン",
+        "slug": "docs/learn/forma"
+      },
+      {
+        "label": "スタイル、フォント、アイコン",
+        "slug": "docs/learn/styles"
+      },
+      {
+        "label": "モーションとジェスチャー",
+        "slug": "docs/learn/motion"
+      },
+      {
+        "label": "Exact Studio でアプリの状態（state）を比較する",
+        "slug": "docs/learn/studio"
+      },
+      {
+        "label": "デバイス上にデータを保存する",
+        "slug": "docs/learn/data"
+      },
+      {
+        "label": "Web 上のデータ",
+        "slug": "docs/learn/data-on-the-web"
+      },
+      {
+        "label": "サインインとシークレット",
+        "slug": "docs/learn/sign-in"
+      },
+      {
+        "label": "ホストをまたぐインタラクション",
+        "slug": "docs/learn/interactions"
+      },
+      {
+        "label": "ブラウザーインタラクション",
+        "slug": "docs/learn/browser-interactions"
+      },
+      {
+        "label": "iOS における Core Haptics パターン",
+        "slug": "docs/learn/ios-haptics"
+      },
+      {
+        "label": "アプリのテストと検証",
+        "slug": "docs/learn/testing"
+      }
+    ]
+  },
+  {
+    "label": "ゲーム",
+    "items": [
+      {
+        "label": "ゲームを作成する",
+        "slug": "docs/learn/games"
+      },
+      {
+        "label": "空間物理とピクチャ",
+        "slug": "docs/learn/games-3d"
+      },
+      {
+        "label": "Aseprite アニメーションをベイクする",
+        "slug": "docs/learn/aseprite"
+      },
+      {
+        "label": "iOS での 2 本指入力",
+        "slug": "docs/learn/two-finger-input"
+      }
+    ]
+  },
+  {
+    "label": "プラットフォーム",
+    "items": [
+      {
+        "label": "プラットフォームを選択する",
+        "slug": "docs/platforms"
+      },
+      {
+        "label": "iOS 向けの開発とビルド",
+        "slug": "docs/platforms/ios"
+      },
+      {
+        "label": "Android 向けの開発とビルド",
+        "slug": "docs/platforms/android"
+      },
+      {
+        "label": "macOS 向けの開発とビルド",
+        "slug": "docs/platforms/macos"
+      },
+      {
+        "label": "Linux 向けの開発とビルド",
+        "slug": "docs/platforms/linux"
+      },
+      {
+        "label": "Windows 上でアプリを実行する",
+        "slug": "docs/platforms/windows"
+      },
+      {
+        "label": "ターミナル向けの開発とビルド",
+        "slug": "docs/platforms/terminal"
+      }
+    ]
+  },
+  {
+    "label": "モジュール",
+    "items": [
+      {
+        "label": "標準パッケージ",
+        "slug": "docs/packages"
+      },
+      {
+        "label": "組み込み機能",
+        "slug": "docs/builtins"
+      },
+      {
+        "label": "アプリ固有モジュールを構築する",
+        "slug": "docs/modules"
+      }
+    ]
+  },
+  {
+    "label": "サンプル",
+    "items": [
+      {
+        "label": "Notes",
+        "slug": "docs/examples/notes"
+      },
+      {
+        "label": "Stocktake",
+        "slug": "docs/examples/stocktake"
+      },
+      {
+        "label": "Shop",
+        "slug": "docs/examples/shop"
+      },
+      {
+        "label": "サーバー駆動 UI",
+        "slug": "docs/examples/sdui"
+      },
+      {
+        "label": "ターミナルハーネス",
+        "slug": "docs/examples/terminal-harness"
+      }
+    ]
+  },
+  {
+    "label": "デリバリー",
+    "items": [
+      {
+        "label": "アプリのビルドとモバイル更新の確認",
+        "slug": "docs/updates"
+      },
+      {
+        "label": "モバイルパッケージのエクスポート",
+        "slug": "docs/store"
+      }
+    ]
+  },
+  {
+    "label": "リファレンス",
+    "items": [
+      {
+        "label": "exact：コマンドリファレンス",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "exact：コマンドリファレンス（概要）",
+            "slug": "docs/reference/cli"
+          },
+          {
+            "label": "ヘルプとフィードバック",
+            "slug": "docs/reference/cli/help-and-feedback"
+          },
+          {
+            "label": "セットアップと開発",
+            "slug": "docs/reference/cli/set-up-and-develop"
+          },
+          {
+            "label": "チェック、フォーマット、修正",
+            "slug": "docs/reference/cli/check-format-and-fix"
+          },
+          {
+            "label": "セッションの操作",
+            "slug": "docs/reference/cli/drive-a-session"
+          },
+          {
+            "label": "検査と編集",
+            "slug": "docs/reference/cli/inspect-and-edit"
+          },
+          {
+            "label": "リクエスト、レコード、チェックポイント",
+            "slug": "docs/reference/cli/requests-records-and-checkpoints"
+          },
+          {
+            "label": "Studio シナリオ",
+            "slug": "docs/reference/cli/studio-scenarios"
+          },
+          {
+            "label": "テストと検証",
+            "slug": "docs/reference/cli/test-and-verify"
+          },
+          {
+            "label": "ビルドとリリース",
+            "slug": "docs/reference/cli/build-and-release"
+          }
+        ]
+      },
+      {
+        "label": "診断（diagnostic）リファレンス",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "診断（diagnostic）リファレンス（概要）",
+            "slug": "docs/reference/diagnostics"
+          },
+          {
+            "label": "コマンドライン",
+            "slug": "docs/reference/diagnostics/command-line"
+          },
+          {
+            "label": "コンパイラ",
+            "slug": "docs/reference/diagnostics/compiler"
+          },
+          {
+            "label": "チェックと修正",
+            "slug": "docs/reference/diagnostics/checks-and-fixes"
+          },
+          {
+            "label": "セッション",
+            "slug": "docs/reference/diagnostics/sessions"
+          },
+          {
+            "label": "Studio ボード",
+            "slug": "docs/reference/diagnostics/studio-boards"
+          },
+          {
+            "label": "開発とデリバリー",
+            "slug": "docs/reference/diagnostics/development-and-delivery"
+          }
+        ]
+      },
+      {
+        "label": "コンパイラ診断（diagnostic）リファレンス",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "コンパイラ診断（diagnostic）リファレンス（概要）",
+            "slug": "docs/reference/compiler-diagnostics"
+          },
+          {
+            "label": "構文",
+            "slug": "docs/reference/compiler-diagnostics/syntax"
+          },
+          {
+            "label": "型",
+            "slug": "docs/reference/compiler-diagnostics/types"
+          },
+          {
+            "label": "解析",
+            "slug": "docs/reference/compiler-diagnostics/analysis"
+          },
+          {
+            "label": "ルート",
+            "slug": "docs/reference/compiler-diagnostics/routes"
+          },
+          {
+            "label": "ロワーリング（Lowering）",
+            "slug": "docs/reference/compiler-diagnostics/lowering"
+          },
+          {
+            "label": "インポートとブロック",
+            "slug": "docs/reference/compiler-diagnostics/imports-and-blocks"
+          },
+          {
+            "label": "ファーストフレーム",
+            "slug": "docs/reference/compiler-diagnostics/first-frame"
+          }
+        ]
+      },
+      {
+        "label": "Contract 関数のルール",
+        "slug": "docs/reference/contract-functions"
+      },
+      {
+        "label": "Web における Contract 要素とスタイル",
+        "slug": "docs/reference/elements"
+      },
+      {
+        "label": "各ホスト上のコントロール",
+        "slug": "docs/reference/controls"
+      },
+      {
+        "label": "Web エミッター",
+        "slug": "docs/reference/web"
+      },
+      {
+        "label": "アプリマニフェストとグラント（grant）リファレンス",
+        "collapsed": true,
+        "items": [
+          {
+            "label": "アプリマニフェストとグラント（grant）リファレンス（概要）",
+            "slug": "docs/reference/app-json"
+          },
+          {
+            "label": "アイデンティティとインストール",
+            "slug": "docs/reference/app-json/identity-and-install"
+          },
+          {
+            "label": "システム統合",
+            "slug": "docs/reference/app-json/system-integration"
+          },
+          {
+            "label": "パッケージとモジュール",
+            "slug": "docs/reference/app-json/packages-and-modules"
+          },
+          {
+            "label": "モジュールのケーパビリティ（capability）",
+            "slug": "docs/reference/app-json/module-capabilities"
+          },
+          {
+            "label": "グラント（grant）行",
+            "slug": "docs/reference/app-json/grant-lines"
+          },
+          {
+            "label": "デバイスグラント（grant）",
+            "slug": "docs/reference/app-json/device-grants"
+          },
+          {
+            "label": "データ、ビルド、実行",
+            "slug": "docs/reference/app-json/data-build-and-run"
+          },
+          {
+            "label": "ホストとリリース",
+            "slug": "docs/reference/app-json/hosts-and-release"
+          },
+          {
+            "label": "静的 Web ビルド",
+            "slug": "docs/reference/app-json/static-web-build"
+          }
+        ]
+      },
+      {
+        "label": "ゲーム入力のリトライ",
+        "slug": "docs/reference/game-input"
+      },
+      {
+        "label": "リプレイとロールバック",
+        "slug": "docs/reference/replay"
+      },
+      {
+        "label": "セキュリティの設計思想",
+        "slug": "docs/reference/security"
+      }
+    ]
+  },
+  {
+    "label": "AI エージェント向け",
+    "items": [
+      {
+        "label": "エージェント向けリソース",
+        "slug": "docs/agents"
+      },
+      {
+        "label": "Contract 早見表",
+        "slug": "docs/agents/contract-card"
+      }
+    ]
+  }
+]

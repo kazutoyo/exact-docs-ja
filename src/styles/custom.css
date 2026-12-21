@@ -1,0 +1,212 @@
+/* Exact-inspired Radix Slate + Accent Blue theme for Astro Starlight.
+   Uses only standard CSS tokens and Starlight's MIT components (no Expo proprietary assets). */
+
+:root,
+::backdrop {
+  /* Dark mode palette (Radix Slate Dark + #1e8fff) */
+  --sl-color-white: #edeef0;
+  --sl-color-gray-1: #edeef0;
+  --sl-color-gray-2: #b0b4ba;
+  --sl-color-gray-3: #777b84;
+  --sl-color-gray-4: #474c54;
+  --sl-color-gray-5: #363a3f;
+  --sl-color-gray-6: #212225;
+  --sl-color-black: #18191b;
+
+  --sl-color-accent-low: #112238;
+  --sl-color-accent: #1e8fff;
+  --sl-color-accent-high: #58a6ff;
+
+  --sl-color-text: #edeef0;
+  --sl-color-text-accent: #58a6ff;
+  --sl-color-text-invert: #ffffff;
+  --sl-color-bg: #18191b;
+  --sl-color-bg-nav: #18191b;
+  --sl-color-bg-sidebar: #1c1d20;
+  --sl-color-bg-inline-code: #272a2d;
+  --sl-color-bg-accent: #1e8fff;
+  --sl-color-hairline-light: #2e3135;
+  --sl-color-hairline: #363a3f;
+  --sl-color-hairline-shade: #2e3135;
+
+  --exact-banner-bg: #112238;
+  --exact-banner-border: #1e426e;
+  --exact-card-bg: #212225;
+  --exact-card-border-hover: #474c54;
+  --exact-sidebar-active-bg: #2e3135;
+
+  /* Typography */
+  --sl-font: 'Inter', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', ui-sans-serif, system-ui, sans-serif;
+  --sl-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --sl-line-height: 1.78;
+  --sl-line-height-headings: 1.3;
+  --sl-content-width: 48rem;
+  --sl-text-h1: 2rem;
+  --sl-text-h2: 1.45rem;
+  --sl-text-h3: 1.15rem;
+  --sl-text-h4: 1.02rem;
+}
+
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+  /* Light mode palette (Radix Slate Light + #1e8fff / #0969da) */
+  --sl-color-white: #1c2024;
+  --sl-color-gray-1: #1c2024;
+  --sl-color-gray-2: #60646c;
+  --sl-color-gray-3: #80838d;
+  --sl-color-gray-4: #8b8d98;
+  --sl-color-gray-5: #d9d9e0;
+  --sl-color-gray-6: #e7e8ec;
+  --sl-color-gray-7: #f9f9fb;
+  --sl-color-black: #ffffff;
+
+  --sl-color-accent-low: #f0f7ff;
+  --sl-color-accent: #0969da;
+  --sl-color-accent-high: #113264;
+
+  --sl-color-text: #1c2024;
+  --sl-color-text-accent: #0969da;
+  --sl-color-text-invert: #ffffff;
+  --sl-color-bg: #ffffff;
+  --sl-color-bg-nav: #ffffff;
+  --sl-color-bg-sidebar: #f9f9fb;
+  --sl-color-bg-inline-code: #f0f0f3;
+  --sl-color-bg-accent: #1e8fff;
+  --sl-color-hairline-light: #e0e1e6;
+  --sl-color-hairline: #d9d9e0;
+  --sl-color-hairline-shade: #e0e1e6;
+
+  --exact-banner-bg: #f0f7ff;
+  --exact-banner-border: #b8d8fc;
+  --exact-card-bg: #f9f9fb;
+  --exact-card-border-hover: #c7c8d1;
+  --exact-sidebar-active-bg: #e7e8ec;
+}
+
+@media (min-width: 50em) {
+  :root {
+    --sl-text-h1: 2.15rem;
+    --sl-text-h2: 1.5rem;
+    --sl-text-h3: 1.18rem;
+  }
+}
+
+/* Header & chrome */
+header.header {
+  border-bottom: 1px solid var(--sl-color-hairline-light);
+}
+
+.site-title {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  font-size: 0.98rem;
+}
+
+/* Unofficial translation notice banner */
+.unofficial-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 0.75rem;
+  padding: 0.45rem 1rem;
+  background: var(--exact-banner-bg);
+  border-bottom: 1px solid var(--exact-banner-border);
+  color: var(--sl-color-text);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.unofficial-badge {
+  display: inline-block;
+  padding: 0.1rem 0.5rem;
+  border-radius: 9999px;
+  background: #1e8fff;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.01em;
+}
+
+.unofficial-banner a {
+  color: var(--sl-color-text-accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 500;
+}
+
+.partial-note {
+  font-size: 0.76rem;
+  color: var(--sl-color-gray-2);
+}
+
+/* Sidebar polish */
+.sidebar-pane {
+  border-inline-end: 1px solid var(--sl-color-hairline-light);
+}
+
+nav.sidebar a[aria-current='page'],
+nav.sidebar a[aria-current='page']:hover,
+nav.sidebar a[aria-current='page']:focus {
+  background-color: var(--exact-sidebar-active-bg);
+  color: var(--sl-color-text);
+  font-weight: 600;
+  border-radius: 6px;
+}
+
+nav.sidebar a {
+  border-radius: 6px;
+}
+
+/* Article typography & inline code */
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3,
+.sl-markdown-content h4,
+main h1 {
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.sl-markdown-content h2 {
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--sl-color-hairline-light);
+}
+
+.sl-markdown-content :not(pre) > code {
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: 5px;
+  padding: 0.12em 0.36em;
+  font-size: 0.86em;
+}
+
+.sl-markdown-content table {
+  font-size: 0.9rem;
+}
+
+/* Cards & hero */
+.card,
+.sl-link-card {
+  background: var(--exact-card-bg);
+  border: 1px solid var(--sl-color-hairline);
+  border-radius: 8px;
+  transition: border-color 140ms ease;
+}
+
+.card:hover,
+.sl-link-card:hover {
+  border-color: var(--exact-card-border-hover);
+}
+
+.sl-link-button.primary {
+  background: #1e8fff;
+  border-color: #1e8fff;
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.sl-link-button.primary:hover {
+  background: #0d7be6;
+  border-color: #0d7be6;
+}

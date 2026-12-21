@@ -1,0 +1,46 @@
+{
+  "doNotTranslate": [
+    "Exact",
+    "Exact 2",
+    "Exact 3",
+    "Contract",
+    "Forma",
+    "Exact Studio",
+    "Studio",
+    "Expo",
+    "Bun",
+    "Rust",
+    "TypeScript",
+    "ibex",
+    "app.json",
+    "app.contract",
+    "app.forma",
+    "llms.txt",
+    "sitemap.md",
+    "WebMCP",
+    "MCP",
+    "Aseprite"
+  ],
+  "preferredTerms": {
+    "host": "ホスト",
+    "route": "ルート",
+    "action": "アクション",
+    "state": "状態（state）",
+    "derive": "派生値（derive）",
+    "resource": "リソース",
+    "mutation": "ミューテーション",
+    "collection": "コレクション",
+    "diagnostic": "診断（diagnostic）",
+    "live reload": "ライブリロード",
+    "static web build": "静的 Web ビルド",
+    "design token": "デザイントークン",
+    "grant": "グラント（grant）",
+    "capability": "ケーパビリティ（capability）"
+  },
+  "styleRules": [
+    "です・ます調（敬体）で自然な技術日本語に訳す。",
+    "インラインコード（`...`）、URL、ファイルパス、CLIコマンド、環境変数名はそのまま保持する。",
+    "Markdown の見出しレベル（#, ##, ###）、箇条書き記号、表の列構成、リンク構文を壊さない。",
+    "リンクテキストは訳してよいが、リンク先 URL とアンカー（#...）は変更しない。"
+  ]
+}

@@ -1,0 +1,39 @@
+---
+title: Exact ドキュメント（非公式日本語訳）
+description: Exact（expo/exact）公式ドキュメントの非公式日本語訳サイトです。毎日公式の更新差分を自動で追従します。
+template: splash
+hero:
+  tagline: Web・iOS・Android・macOS・Linux・Windows 向けネイティブアプリを構築する Exact の非公式日本語ドキュメントです。
+  actions:
+    - text: はじめる（Get started）
+      link: /exact-docs-ja/docs/start/
+      icon: right-arrow
+    - text: 公式ドキュメント（英語）
+      link: https://exact.expo.dev/docs
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<CardGrid stagger>
+  <LinkCard
+    title="最初の Exact アプリを実行"
+    description="exact コマンドのインストールと Hello アプリの起動手順。"
+    href="/exact-docs-ja/docs/start/"
+  />
+  <LinkCard
+    title="Contract 言語ガイド"
+    description="Exact アプリを記述する Contract 言語の基礎からルーティング・データ管理まで。"
+    href="/exact-docs-ja/docs/learn/contract-for-humans/"
+  />
+  <LinkCard
+    title="CLI リファレンス"
+    description="exact コマンド一覧、引数、終了コード、JSON 出力仕様。"
+    href="/exact-docs-ja/docs/reference/cli/"
+  />
+  <Card title="翻訳ステータス" icon="information">
+    同期対象: **92 ページ** / 翻訳率: **100.0%**（2,297 / 2,297 ブロック）<br />
+    最終同期: 2026-12-20（MIT License / 原文: [expo/exact](https://github.com/expo/exact)）
+  </Card>
+</CardGrid>

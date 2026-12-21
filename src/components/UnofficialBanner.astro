@@ -1,0 +1,28 @@
+---
+import syncMeta from '../generated/sync-meta.json';
+
+const slug = Astro.locals.starlightRoute?.id?.replace(/\.(md|mdx)$/, '') ?? '';
+const pages = (syncMeta.pages ?? {}) as Record<
+  string,
+  { officialUrl: string; translatedBlocks: number; totalBlocks: number; modificationDate?: string }
+>;
+const pageMeta = pages[slug];
+const officialUrl = pageMeta?.officialUrl ?? 'https://exact.expo.dev/docs';
+const syncedAt = syncMeta.syncedAt ? syncMeta.syncedAt.slice(0, 10) : '未同期';
+const untranslated = pageMeta ? pageMeta.totalBlocks - pageMeta.translatedBlocks : 0;
+---
+
+<div class="unofficial-banner" role="note">
+  <span class="unofficial-badge">非公式日本語訳</span>
+  <span>
+    このサイトは <a href="https://exact.expo.dev/docs" target="_blank" rel="noopener noreferrer">Exact 公式ドキュメント</a> の非公式日本語訳です（MIT License / 同期日: {syncedAt}）。
+  </span>
+  <a class="official-link" href={officialUrl} target="_blank" rel="noopener noreferrer">
+    このページの原文を開く ↗
+  </a>
+  {untranslated > 0 && (
+    <span class="partial-note">
+      （一部未訳 {untranslated} ブロックは原文のまま表示しています）
+    </span>
+  )}
+</div>
